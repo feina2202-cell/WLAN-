@@ -135,3 +135,7 @@ DNS-Server) als DNS-Server eintragen.
 - [ ] Safari: Tracking verhindern, Cookies blockieren, IP verbergen
 - [ ] App-Tracking-Anfragen aus, personalisierte Werbung aus
 - [ ] DNS-Werbeblocker-Profil installiert
+
+---
+
+Weitere Anleitung: [Garmin Epix einrichten](garmin-epix/README.md) (inkl. WLAN und Kompass).
