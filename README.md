@@ -138,6 +138,6 @@ DNS-Server) als DNS-Server eintragen.
 
 ---
 
-
-Weitere Anleitung: [Garmin Epix einrichten](garmin-epix/README.md) (inkl. WLAN und Kompass).
-Weitere Anleitung: [Solar-DTU ins Heim-WLAN einbinden](solar-dtu/README.md) (Hoymiles und OpenDTU).
+Weitere Anleitungen:
+- [Garmin Epix einrichten](garmin-epix/README.md) (inkl. WLAN und Kompass)
+- [Solar-DTU ins Heim-WLAN einbinden](solar-dtu/README.md) (Hoymiles und OpenDTU)
