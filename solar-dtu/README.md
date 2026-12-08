@@ -51,8 +51,10 @@ Die DTU kennt Wechselrichter nur über deren Seriennummer. Nach einem Tausch
 muss der alte entfernt und der neue eingetragen werden.
 
 **Vorher prüfen:** Passt der neue Wechselrichter zur DTU?
-- **HM-Serie** (Seriennummer beginnt mit 11…): funkt per NRF24.
-- **HMS/HMT-Serie** (beginnt mit 1…/13…/14…): braucht eine DTU, die HMS unterstützt
+Die Modellbezeichnung steht auf dem Typenschild des Wechselrichters.
+- **HM-Serie** (z. B. HM-600, HM-800): funkt per NRF24 – funktioniert mit jeder
+  Hoymiles-DTU und mit OpenDTU mit NRF24-Modul.
+- **HMS/HMT-Serie** (z. B. HMS-800W-2T): braucht eine DTU, die HMS unterstützt
   (z. B. DTU-WLite-S, DTU-Pro-S) bzw. bei OpenDTU ein **CMT2300A-Funkmodul**.
 
 ### Hoymiles (S-Miles Installer)
