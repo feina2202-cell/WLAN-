@@ -45,6 +45,37 @@ leicht abweichen.
 
 ---
 
+## Wechselrichter ersetzt – DTU anpassen
+
+Die DTU kennt Wechselrichter nur über deren Seriennummer. Nach einem Tausch
+muss der alte entfernt und der neue eingetragen werden.
+
+**Vorher prüfen:** Passt der neue Wechselrichter zur DTU?
+- **HM-Serie** (Seriennummer beginnt mit 11…): funkt per NRF24.
+- **HMS/HMT-Serie** (beginnt mit 1…/13…/14…): braucht eine DTU, die HMS unterstützt
+  (z. B. DTU-WLite-S, DTU-Pro-S) bzw. bei OpenDTU ein **CMT2300A-Funkmodul**.
+
+### Hoymiles (S-Miles Installer)
+1. App öffnen › Anlage wählen › **Geräte/Geräteverwaltung**.
+2. Alten Wechselrichter auswählen und **ersetzen** (bzw. löschen) und die
+   **neue Seriennummer** eintragen oder per QR-Code scannen.
+3. Handy mit dem WLAN der DTU verbinden (siehe oben) und im Werkzeugbereich die
+   Gerätekonfiguration an die DTU **übertragen/synchronisieren**.
+4. Etwa 15–30 Minuten warten, bis der neue Wechselrichter Daten liefert
+   (nur bei Tageslicht – er braucht Strom von den Modulen).
+
+### OpenDTU
+1. Weboberfläche öffnen › **Einstellungen › Inverter**.
+2. Alten Wechselrichter **löschen**.
+3. **Neuen hinzufügen**: Seriennummer und Name eintragen, speichern.
+4. Bei HMS/HMT unter **Einstellungen › DTU** prüfen, ob das CMT-Modul aktiv ist.
+5. Auf der Live-Ansicht warten, bis Daten erscheinen (Tageslicht nötig).
+
+**Tipp:** Kommen keine Daten, DTU kurz vom Strom trennen und näher an den
+Wechselrichter stellen – Funkreichweite ist oft das Problem.
+
+---
+
 ## Wenn es nicht klappt
 
 - Im Router prüfen, ob 2,4 GHz aktiv ist; bei kombiniertem Netz ggf.
