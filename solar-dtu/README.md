@@ -78,6 +78,35 @@ Wechselrichter stellen – Funkreichweite ist oft das Problem.
 
 ---
 
+## Zweiten Wechselrichter zusätzlich betreiben
+
+Sollen alter und neuer Wechselrichter **beide** laufen, den neuen
+**hinzufügen** statt den alten zu ersetzen.
+
+### Hoymiles (S-Miles Installer)
+1. App öffnen › Anlage wählen › **Geräte/Geräteverwaltung**.
+2. **Wechselrichter hinzufügen** und die Seriennummer des neuen Geräts eintragen
+   oder per QR-Code scannen – den alten **nicht** löschen.
+3. Handy mit dem WLAN der DTU verbinden und die Gerätekonfiguration an die DTU
+   **übertragen/synchronisieren**.
+
+### OpenDTU
+1. **Einstellungen › Inverter** › **Neuen Inverter hinzufügen** (Seriennummer, Name).
+2. Der alte Wechselrichter bleibt in der Liste.
+
+### Grenzen beachten
+- **Funktechnik:** HM- und HMS/HMT-Geräte gemischt? Dann braucht die DTU beide
+  Funkarten – bei Hoymiles ein Modell mit „-S" (z. B. DTU-WLite-S, DTU-Pro-S),
+  bei OpenDTU ein NRF24- **und** ein CMT2300A-Modul.
+- **Anzahl:** Die DTU-WLite verwaltet nur wenige Wechselrichter (genaue Zahl im
+  Datenblatt des Modells); für größere Anlagen ist die DTU-Pro gedacht.
+- **Gesetzliche Grenze:** Ein Balkonkraftwerk darf in Deutschland insgesamt
+  höchstens **800 W** einspeisen. Mit zwei Wechselrichtern ist das schnell
+  überschritten – darüber sind Anmeldung beim Netzbetreiber und eine
+  Elektrofachkraft nötig.
+
+---
+
 ## Wenn es nicht klappt
 
 - Im Router prüfen, ob 2,4 GHz aktiv ist; bei kombiniertem Netz ggf.
